@@ -1,0 +1,92 @@
+{
+  "name": "Demelyn Concepcion",
+  "title": "AI-First Software Engineer · Web Developer · IT Student",
+  "location": "P-6, San Isidro, Damulog, Bukidnon",
+  "email": "demelynconcepcion02052005@gmail.com",
+  "phone": "09702409812",
+  "facebook": "https://www.facebook.com/share/17FPmnxVqp/",
+  "github": "https://github.com/concepciondemelyn332-dotcom",
+  "avatar": "avatar.png",
+  "about": "I’m a 3rd-year college student passionate about coding, design, and digital editing. I enjoy creating projects that blend creativity with technology, transforming ideas into functional and visually appealing digital solutions.",
+  "tech": [
+    {
+      "title": "Languages",
+      "items": [
+        "Python",
+        "JavaScript",
+        "HTML/CSS",
+        "C++"
+      ]
+    },
+    {
+      "title": "Frameworks",
+      "items": [
+        "React",
+        "Node.js",
+        "Django",
+        "Flask"
+      ]
+    },
+    {
+      "title": "Database",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite"
+      ]
+    },
+    {
+      "title": "Cloud",
+      "items": [
+        "Firebase",
+        "AWS",
+        "GitHub Pages"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "title": "Web Dev",
+      "items": [
+        "Responsive HTML/CSS",
+        "JavaScript & React",
+        "REST APIs"
+      ]
+    },
+    {
+      "title": "Design",
+      "items": [
+        "Figma",
+        "Photoshop",
+        "Canva"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Git",
+        "VS Code",
+        "Firebase"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Developer",
+      "company": "Freelance",
+      "years": "2022–Present",
+      "description": "Building apps and UI designs."
+    }
+  ],
+  "education": [
+    {
+      "degree": "BSIT",
+      "place": "Philippine Countryville College, Inc.",
+      "year": "3rd Year - Present"
+    }
+  ],
+  "achievements": [
+    "Dean’s Lister",
+    "High grades in Programming"
+  ]
+}
